@@ -1,23 +1,55 @@
 # HiveDesk
 
-Локальный помощник для Bee Swarm Simulator на Windows x64. Интерфейс на русском языке.
+A local Windows companion for **Bee Swarm Simulator**. Compare your hive with a build, check which combos you can keep, and review your farm sessions in one place.
 
-**[Скачать последнюю версию](https://github.com/rushbluefire-beep/HiveDesk/releases/latest)** · В разделе Assets выберите файл HiveDesk-Setup с расширением .exe.
+**[Download for Windows x64](https://github.com/rushbluefire-beep/HiveDesk/releases/latest)** · [Quick start](#quick-start) · [Data and privacy](#data-and-privacy) · [Roadmap](ROADMAP.md) · [Get involved](CONTRIBUTING.md)
 
-- Анализ сессий Revolution Macro, темпа фарма и истории плантеров по доступным локальным данным.
-- Конструктор улья и подбор Hive Combos по цвету, Gifted и мутациям.
-- Групповое заполнение сот по снимку. Вид пчелы выбирает игрок, совпадения нужно проверить.
-- Можно пользоваться справочником и конструктором без макроса.
+English · Português (Brasil) · Español · Русский
 
-## Установка и обновления
+![A HiveDesk build preview with separate panels for the hive, combo effects and missing requirements](docs/meta.png)
 
-Запустите установщик для текущего пользователя Windows. Установщик не имеет подписи Windows Authenticode. Сверяйте SHA-256 с описанием релиза.
+## Quick start
 
-Начиная с 2.3.1 приложение проверяет обновления на GitHub. Оно сверяет подпись манифеста Ed25519 и хеш установщика. Установка требует подтверждения. Проверку можно отключить в настройках. В старых версиях с поддержкой обновлений можно указать адрес вручную.
+1. Open the [latest release](https://github.com/rushbluefire-beep/HiveDesk/releases/latest). Under **Assets**, download the file named `HiveDesk-Setup-…-x64.exe`. The JSON file is for the updater. GitHub's automatic source archives only contain the distribution repository.
+2. Check the SHA-256 against the release notes. The installer has no Windows Authenticode signature. Run the installer for the current Windows user. Save any open draft before upgrading.
+3. Choose a language from the top bar or Settings. Fresh profiles start in English. Older profiles without a language preference keep Russian.
+4. Open **Hive → Hive Builder**. Paste a screenshot with Ctrl+V for reference, or start with an empty grid. Drag bees onto the separate 50-cell board. Right-click a filled cell for Gifted. Use Ctrl+Z and Ctrl+Y to undo or redo edits. Screenshots are optional and stay in the editor.
+5. Set the unlocked slot count in your player profile. Open **Hive → Meta hives** to compare variants. Use **Add variant** to save a separate copy. Keep the main hive for your actual bees.
+
+**Português** · Baixe o instalador .exe em Assets. Escolha Português (Brasil) no topo da janela.  
+**Español** · Descarga el instalador .exe en Assets. Selecciona Español en la barra superior.  
+**Русский** · Скачайте установщик .exe в разделе Assets. Язык можно поменять на верхней панели.
+
+## What to check first
+
+| Question | Where to look |
+| --- | --- |
+| Can I use a combo without losing my Fuzzy Bee? | **Hive → Combos** filters recipes by bee, effect, mutation and readiness. Inspect blocked moves and overlapping cells before making changes. |
+| Am I ready to switch colors? | **Meta hives** compares 30 Mixed, Blue, Red and White variants. Review species, Gifted and mutation gaps, equipment and SSA passives. Historical Gifted discoveries and currently placed bees are separate. |
+| Where did my farm time go? | **Farm overview** and **Sessions** show available activity, timing and errors. Compare similar runs. A timing correlation alone cannot establish cause. |
+| Which materials block several purchases? | **Purchase planner** accounts for reservations, goal order and nested crafting. Unknown stock is marked with a question mark. |
+| What can I add to the Sticker Stack? | **Stickers** tracks copies, wanted items, sets and Stack history separately. Stack marks do not consume a copy. Check quest needs before using duplicates. |
+
+![Sticker collection showing the book, wishlist, missing set pieces and Stack history](docs/stickers.png)
+
+## Data and privacy
+
+No account or macro is needed to plan hives, use the reference or manage collections. HiveDesk stores profiles and backups under your Windows account. It reads supported macro files locally and does not change macro settings or control Roblox.
+
+| Source | Available when recorded | Limits |
+| --- | --- | --- |
+| Revolution Macro | Session history, honey readings, fields, errors, planter records and inventory samples | Stock changes can include spending. Text reward summaries are separate. |
+| Natro Macro | Main-loop sessions and activity from `settings/debug_log.txt`, selected counters and planter schedules from `settings/nm_config.ini` | StatMonitor snapshots may belong to another run. They are shown separately. Scheduled times do not prove growth or harvest. |
+| Your profile | Hive layout, owned equipment, SSA history, reserves and Sticker Stack | User-entered. The app does not infer a hive from a screenshot. |
+
+Use the source selector in Farm overview if automatic detection finds the wrong folder. Pick the macro root containing its settings. Empty or incompatible logs limit the data shown. Only share cropped, redacted screenshots when reporting problems.
+
+**Updates.** HiveDesk checks the configured GitHub feed, verifies the signed manifest and checks the downloaded installer. You choose when to install. Check manually or disable checks under **Settings → Updates**. Backups are under **Settings → Data**.
 
 `https://github.com/rushbluefire-beep/HiveDesk/releases/latest/download/hivedesk.json`
 
-Профили и настройки хранятся на компьютере. Снимки улья обрабатываются локально. Для аналитики HiveDesk читает файлы Revolution Macro без изменения его настроек. При отсутствии данных некоторые показатели недоступны.
+## Community references
 
-Неофициальный проект сообщества. Оценки комбо ориентировочные. Источники включают [BSS Wiki](https://bee-swarm-simulator.fandom.com/wiki/Bee_Swarm_Simulator_Wiki), [BSSMeta](https://bssmeta.org/guides/hive-combos) и [BSS Tools](https://bsstools.org/guides/hive-combos/).
+Builds are dated examples, with adaptations for different play styles. Rankings are estimates. Check disputed effects in game, especially after patches. See [BSSMeta](https://bssmeta.org/guides/hive-meta), [BSS Tools](https://bss-tools.com/hive-combos), [BSS Wiki](https://bee-swarm-simulator.fandom.com/wiki/Sticker_Stack) and [Natro Macro](https://github.com/NatroTeam/NatroMacro).
 
+This repository hosts public builds and documentation. HiveDesk is an independent community project, unaffiliated with Roblox, Onett or the macro developers.
