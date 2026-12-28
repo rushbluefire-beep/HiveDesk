@@ -18,6 +18,12 @@ English · Português (Brasil) · Español · Русский
 
 ![First launch with English selected and four language choices](docs/welcome.png)
 
+## Smart Hive Optimizer
+
+Open **Hive > Smart Optimizer** and choose a color. Start with a replacement limit of **0** for swaps only. Pin any slots that must stay in place. Active and contested combos are locked automatically.
+
+Allow up to three surplus duplicates to be replaced. Mythic, Event, Gifted, mutated and equipped bees can move but stay in the hive. Review the numbered steps in order, then save a separate variant. The search considers up to four additional combos and does not predict honey income.
+
 ## What to check first
 
 | Question | Where to look |
