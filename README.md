@@ -12,13 +12,11 @@ English · Português (Brasil) · Español · Русский
 
 1. Open the [latest release](https://github.com/rushbluefire-beep/HiveDesk/releases/latest). Under **Assets**, download the file named `HiveDesk-Setup-…-x64.exe`. The JSON file is for the updater. GitHub's automatic source archives only contain the distribution repository.
 2. Check the SHA-256 against the release notes. The installer has no Windows Authenticode signature. Run the installer for the current Windows user. Save any open draft before upgrading.
-3. Choose a language from the top bar or Settings. Fresh profiles start in English. Older profiles without a language preference keep Russian.
+3. On first launch, choose English (preselected), Português (Brasil), Español or Русский and press **Continue**. You can switch later from the top bar or Settings. Updates preserve your existing language.
 4. Open **Hive → Hive Builder**. Paste a screenshot with Ctrl+V for reference, or start with an empty grid. Drag bees onto the separate 50-cell board. Right-click a filled cell for Gifted. Use Ctrl+Z and Ctrl+Y to undo or redo edits. Screenshots are optional and stay in the editor.
 5. Set the unlocked slot count in your player profile. Open **Hive → Meta hives** to compare variants. Use **Add variant** to save a separate copy. Keep the main hive for your actual bees.
 
-**Português** · Baixe o instalador .exe em Assets. Escolha Português (Brasil) no topo da janela.  
-**Español** · Descarga el instalador .exe en Assets. Selecciona Español en la barra superior.  
-**Русский** · Скачайте установщик .exe в разделе Assets. Язык можно поменять на верхней панели.
+![First launch with English selected and four language choices](docs/welcome.png)
 
 ## What to check first
 
