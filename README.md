@@ -40,9 +40,13 @@ Allow up to three surplus duplicates to be replaced. Mythic, Event, Gifted, muta
 
 Select **ChatGPT report** in Farm overview or Sessions to save a Markdown file locally. It includes a prompt in your interface language, up to 30 sessions, errors, inventory samples, saved rewards and known equipment and goals. Natro snapshots are listed separately. Review the file before sharing it. HiveDesk does not upload it.
 
+## Scenarios for Revolution Macro
+
+Save a field rotation while farming. Exit Revolution completely before applying it, refresh Scenarios and confirm the preset. Restart Revolution in regular mode. Your existing background schedules stay in Revolution. [Setup and rollback guide](SCENARIOS.md)
+
 ## Data and privacy
 
-No account or macro is needed to plan hives, use the reference or manage collections. HiveDesk stores profiles and backups under your Windows account. It reads supported macro files locally and does not change macro settings or control Roblox.
+No account or macro is needed to plan hives, use the reference or manage collections. HiveDesk stores profiles and backups under your Windows account. Analytics read supported macro files locally. The optional Scenarios editor can replace the selected Revolution Gather queue after confirmation. HiveDesk does not control Roblox. Optional inventory readings process the left side of the Roblox window locally without saving images.
 
 | Source | Available when recorded | Limits |
 | --- | --- | --- |
