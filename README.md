@@ -36,6 +36,10 @@ Allow up to three surplus duplicates to be replaced. Mythic, Event, Gifted, muta
 
 ![Sticker collection showing the book, wishlist, missing set pieces and Stack history](docs/stickers.png)
 
+## ChatGPT report
+
+Select **ChatGPT report** in Farm overview or Sessions to save a Markdown file locally. It includes a prompt in your interface language, up to 30 sessions, errors, inventory samples, saved rewards and known equipment and goals. Natro snapshots are listed separately. Review the file before sharing it. HiveDesk does not upload it.
+
 ## Data and privacy
 
 No account or macro is needed to plan hives, use the reference or manage collections. HiveDesk stores profiles and backups under your Windows account. It reads supported macro files locally and does not change macro settings or control Roblox.
